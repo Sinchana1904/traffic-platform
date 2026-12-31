@@ -1,0 +1,201 @@
+{
+ "location": "Bus Stop Junction",
+ "source_video": "20261109_153435",
+ "recorded_start": "2026-11-09T15:34:35+05:30",
+ "reference_size": [
+  1068,
+  480
+ ],
+ "trim_end_sec": 12,
+ "camera": {
+  "f_over_width": 0.7472,
+  "horizon_over_height": 0.1385,
+  "cx_over_width": 0.5,
+  "cy_over_height": 0.5,
+  "height_m": 6.1,
+  "method": "horizon from dashed-lane vanishing point; focal length from the vertical vanishing point (matches the clip-3 phone at 1x); height = 6.03 m median of 577 detected car widths, 5.63 m from 452 autos, 5.8-7.1 m by hand",
+  "uncertainty": "about +/-8% on distance and speed"
+ },
+ "zones": {
+  "carriageway_right": [
+   [
+    0.4925,
+    0.2417
+   ],
+   [
+    0.53,
+    0.2417
+   ],
+   [
+    0.618,
+    0.3333
+   ],
+   [
+    0.8333,
+    0.5312
+   ],
+   [
+    0.9644,
+    0.625
+   ],
+   [
+    1.0,
+    0.6875
+   ],
+   [
+    1.0,
+    1.0
+   ],
+   [
+    0.5674,
+    1.0
+   ]
+  ],
+  "carriageway_left": [
+   [
+    0.4438,
+    0.2417
+   ],
+   [
+    0.4794,
+    0.2417
+   ],
+   [
+    0.4082,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    0.625
+   ],
+   [
+    0.0562,
+    0.5458
+   ],
+   [
+    0.2622,
+    0.3583
+   ],
+   [
+    0.3745,
+    0.2667
+   ]
+  ],
+  "bus_bay": [
+   [
+    0.1404,
+    0.2917
+   ],
+   [
+    0.323,
+    0.2458
+   ],
+   [
+    0.367,
+    0.2667
+   ],
+   [
+    0.2715,
+    0.375
+   ],
+   [
+    0.0655,
+    0.5458
+   ],
+   [
+    0.0,
+    0.6042
+   ],
+   [
+    0.0,
+    0.4792
+   ]
+  ],
+  "exclude_median": [
+   [
+    0.4794,
+    0.2417
+   ],
+   [
+    0.4925,
+    0.2417
+   ],
+   [
+    0.5674,
+    1.0
+   ],
+   [
+    0.4082,
+    1.0
+   ]
+  ],
+  "exclude_footpath_right": [
+   [
+    0.6086,
+    0.2292
+   ],
+   [
+    1.0,
+    0.2292
+   ],
+   [
+    1.0,
+    0.6875
+   ],
+   [
+    0.9644,
+    0.625
+   ],
+   [
+    0.8333,
+    0.5312
+   ],
+   [
+    0.618,
+    0.3333
+   ]
+  ],
+  "exclude_footpath_left": [
+   [
+    0.0,
+    0.25
+   ],
+   [
+    0.309,
+    0.2083
+   ],
+   [
+    0.1404,
+    0.2917
+   ],
+   [
+    0.0,
+    0.4792
+   ]
+  ]
+ },
+ "directions": {
+  "carriageway_left": "away from camera",
+  "carriageway_right": "towards camera"
+ },
+ "count_lines": {
+  "carriageway_left": 0.62,
+  "carriageway_right": 0.62
+ },
+ "thresholds": {
+  "free_max": 11,
+  "heavy_min": 15,
+  "heavy_speed_kmph": 8,
+  "speed_limit_kmph": 40,
+  "proximity_m": 3
+ },
+ "lat": 12.9177,
+ "lon": 77.4838,
+ "aliases": [
+  "Kengeri Bus Stop"
+ ]
+}

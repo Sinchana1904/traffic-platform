@@ -1,0 +1,12 @@
+# Traffic Intelligence platform - backend
+# PyTorch with CUDA is NOT listed: keep the CUDA build you already use for the
+# detector (check: py -3.13 -c "import torch; print(torch.cuda.is_available())").
+ultralytics>=8.3
+supervision>=0.25
+trackers>=2.0
+opencv-python>=4.9
+numpy>=1.26
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+google-genai>=1.0
